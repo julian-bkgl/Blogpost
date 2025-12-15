@@ -11,4 +11,4 @@ Of course, not everything on Netflix is like this. There are still shows that ta
 As viewers, we’re part of this system too. The more we click on what’s easy, the more we get served the same. But we can push back — by choosing shows that challenge us, by talking about what we miss in storytelling, and by reminding platforms that we want more than just background noise.
 
 Netflix has the power to tell amazing stories. Let’s hope it doesn’t forget that in the race for views.
-<img width="914" height="709" alt="image" src="https://github.com/user-attachments/assets/c721a503-588b-48f0-be2d-2d1080006276" />
+<img width="914" height="709" alt="image" src="https://www.bkgl.de/fileadmin/_processed_/4/7/csm_bkgl-herzlich-willkommen-04_6aaa4542fd.jpg" />
